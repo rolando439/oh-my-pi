@@ -1,0 +1,21 @@
+disabledProviders:
+  - claude
+  - claude-plugins
+  - codex
+  - gemini
+  - opencode
+  - github
+  - agents
+  - agents-md
+  - cline
+  - cursor
+  - mcp-json
+  - omp-plugins
+  - ssh
+  - vscode
+  - windsurf
+
+tools:
+  approvalMode: always-ask
+  approval:
+    bash: prompt
